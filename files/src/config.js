@@ -1,0 +1,35 @@
+// DREAD — central project settings.
+// Every tunable number lives here only (Master Development Book, Chapter 01).
+export const CONFIG = Object.freeze({
+  version: '0.7.34',
+  chapter: 7,
+  fov: 72,
+  near: 0.1,
+  far: 3000,
+  pixelRatioCap: 1.0,
+  targetFps: 60,
+  frameBudgetMs: 16.67,
+  saveVersion: 1,
+  chunkSize: 64,
+  viewRadius: 2,
+  player: Object.freeze({
+    eyeHeight: 1.68,
+    crouchEyeHeight: 1.12,
+    walkSpeed: 4.3,
+    runSpeed: 7.2,
+    crouchSpeed: 1.7,
+    jumpVelocity: 7.4,
+    gravity: 22,
+    radius: 0.35,
+    lookSensitivity: 0.0042,
+  }),
+  colors: Object.freeze({
+    deepPine: '#1C2A1E',
+    moss: '#4A5D3A',
+    dryEarth: '#8A7A5C',
+    seaSlate: '#2E4A52',
+    charcoalUi: '#22252B',
+    signalOrange: '#E8762C',
+    champagne: '#D9A45B',
+  }),
+});
